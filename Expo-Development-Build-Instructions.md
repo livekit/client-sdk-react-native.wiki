@@ -1,5 +1,3 @@
-# Expo Development Build Instructions
-
 These instructions aim to help you get LiveKit running with Expo development builds. Unfortunately, LiveKit is not available on Expo Go due to native code being required, but you can use the [expo-dev-client](https://docs.expo.dev/development/getting-started/) library to run your Expo app with a dev build.
 
 ## Development Build
