@@ -30,5 +30,6 @@ Add the [config plugin for react-native-webrtc](https://github.com/expo/config-p
     ]
   }
 }
+```
 
 You can now create dev builds with `eas build --profile development --local`.
